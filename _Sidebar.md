@@ -1,0 +1,28 @@
+About
+* Secrets with Kubernetes
+* Secrets with Trousseau
+* Notes
+* Legal notice
+
+Getting help 
+* [Questions](https://github.com/ondat/trousseau/discussions)
+* [Contributing](https://github.com/ondat/trousseau/blob/main/CONTRIBUTING.md)
+* [Reporting issues](https://github.com/ondat/trousseau/issues)
+
+How it works
+* Overview
+* Install and update
+
+How to use
+* Installation overview
+* Connected installation
+* Disconnected installation
+* Building from sources
+
+How to operate
+* Logging & Monitoring
+* Support and
+
+Integration
+* SOPS
+
