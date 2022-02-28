@@ -6,7 +6,7 @@ About
 
 Getting help 
 * [Questions](https://github.com/ondat/trousseau/discussions)
-* [Contributing](https://github.com/ondat/trousseau/blob/main/CONTRIBUTING.md)
+* [Contributing](https://github.com/rovandep/trousseau/wiki/Contributing)
 * [Reporting issues](https://github.com/ondat/trousseau/issues)
 
 How it works
