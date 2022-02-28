@@ -1,6 +1,6 @@
 About
-* Secrets with Kubernetes
-* Secrets with Trousseau
+* [Secrets with Kubernetes](https://github.com/rovandep/trousseau/wiki/Secrets-with-Kubernetes)
+* [Secrets with Trousseau](https://github.com/rovandep/trousseau/wiki/Secrets-with-Trousseau)
 * Notes
 * Legal notice
 
