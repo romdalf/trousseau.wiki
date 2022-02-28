@@ -4,11 +4,11 @@
 
 **_The 5-minute read about Trousseau_**
 
-* What is Trousseau?
-* What is Trousseau for?
-* What does Trousseau solve?
-* What are Trousseau's design principles?
-* How does Trousseau accomplish its goals?
+* [What is Trousseau?](https://github.com/rovandep/trousseau/wiki#what-is-trousseau)
+* [What is Trousseau for?](https://github.com/rovandep/trousseau/wiki#what-is-trousseau-for)
+* [What does Trousseau solve?](https://github.com/rovandep/trousseau/wiki#what-does-trousseau-solve)
+* [What are Trousseau's design principles?](https://github.com/rovandep/trousseau/wiki#what-are-trousseaus-design-principles)
+* [How does Trousseau accomplish its goals?](https://github.com/rovandep/trousseau/wiki#how-does-trousseau-accomplish-its-goals)
 
 ## What is Trousseau?
 Trousseau is an open-source project leveraging the [Kubernetes Key Management Service (KMS) provider framework](https://kubernetes.io/docs/tasks/administer-cluster/kms-provider/) to secure Secrets within the Kubernetes *etcd* instance using the concept of Transit Key stored within a remote KMS.  
