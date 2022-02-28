@@ -21,7 +21,8 @@ How to use
 
 How to operate
 * Logging & Monitoring
-* Support and
+* Support and Issues
+* Reporting Security issue
 
 Integration
 * SOPS
